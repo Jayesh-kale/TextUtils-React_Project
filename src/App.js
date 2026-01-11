@@ -26,10 +26,6 @@ function App() {
         <TextArea heading="Enter The Text You Want To Analyse" mode={mode} /></div>
       <div className='container p-5'>
         <Table mode={mode} togglemode={togglemode} /></div>
-      <div className="App">
-        <h1>My Google Map</h1>
-        <MapComponent />
-      </div>
     </>
   );
 }
